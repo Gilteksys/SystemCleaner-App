@@ -1,0 +1,39 @@
+﻿LICENÇA DE USO DO SYSTEM CLEANER
+
+Copyright (c) 2026 Teksys. Todos os direitos reservados.
+
+1. O QUE É PERMITIDO
+Você pode instalar e usar o System Cleaner gratuitamente, para fins pessoais ou
+profissionais, em quantos computadores quiser, desde que tenha autorização para
+usá-los.
+
+2. O QUE NÃO É PERMITIDO
+Sem autorização prévia e por escrito da Teksys, você não pode:
+  a) copiar, modificar ou criar programas derivados do System Cleaner;
+  b) vender, alugar, sublicenciar ou redistribuir o programa ou seu instalador;
+  c) fazer engenharia reversa, descompilar ou desmontar o programa, exceto quando
+     a lei permitir apesar desta restrição;
+  d) remover avisos de direitos autorais ou usar o nome e o ícone do programa.
+O código-fonte não é fornecido e continua sendo propriedade da Teksys.
+
+3. COMPONENTES DE TERCEIROS
+O programa inclui componentes de código aberto, listados em
+THIRD-PARTY-NOTICES.txt. Eles seguem as próprias licenças, e nada neste
+documento limita os direitos que elas concedem.
+
+4. O PROGRAMA APAGA ARQUIVOS
+Arquivos temporários e de cache são apagados em definitivo. Confira a lista antes
+de confirmar e mantenha cópia de segurança dos seus dados importantes.
+
+5. GARANTIA E RESPONSABILIDADE
+O programa é gratuito e fornecido no estado em que se encontra. Na medida
+permitida pela lei, a Teksys não oferece garantias adicionais nem responde por
+danos indiretos ou perda de dados decorrentes do uso. Nada aqui afasta direitos
+que a lei garante ao consumidor.
+
+6. ENCERRAMENTO
+Esta licença termina se você descumprir estas condições. Nesse caso, pare de usar
+o programa e remova-o.
+
+7. LEI APLICÁVEL
+Esta licença é regida pelas leis do Brasil.
