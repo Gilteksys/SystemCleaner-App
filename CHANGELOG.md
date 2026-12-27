@@ -1,6 +1,22 @@
 # Histórico de versões
 
-## 0.5.0 (beta)
+## 0.5.3 (beta)
+
+- Arquivos em uso, como o cache de um navegador aberto, agora aparecem no resultado da limpeza.
+
+## 0.5.2 (beta, não publicada)
+
+- Tela principal refeita: total e botão principal em um painel fixo, categorias em uma lista única.
+- Cores da Teksys no lugar do fundo tingido pelo papel de parede.
+
+## 0.5.1 (beta, não publicada)
+
+- A análise do repositório de componentes não trava mais quando o Windows tem uma reinicialização pendente.
+- A limpeza desse repositório nunca reinicia o computador.
+- Esse item, que leva minutos, vem desmarcado; os outros terminam em segundos.
+- A tela mostra o que falta analisar e há quanto tempo. Se você cancelar, o que já está pronto continua valendo.
+
+## 0.5.0 (beta, não publicada)
 
 ### Segurança
 - A limpeza remove somente os arquivos listados na análise que não mudaram desde então.
