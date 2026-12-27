@@ -14,7 +14,7 @@
 - Detalhes do que será limpo em cada categoria, progresso real e resultado por categoria.
 - Em duplicados, escolha de qual cópia manter, abertura do local e seleção em massa.
 - Tema claro e escuro, ícone, tela "Sobre" e nomes para leitores de tela.
-- Instalador e versão portátil.
+- Instalador.
 - Licença proprietária e avisos de componentes de terceiros, visíveis em "Sobre".
 
 ### Correções
